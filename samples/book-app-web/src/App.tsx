@@ -83,7 +83,6 @@ export default function App() {
             <h2>{filteredBooks.length} books shown</h2>
             <p>Stats update as filters change so learners can validate behavior quickly.</p>
           </div>
-
           {filteredBooks.length > 0 ? (
             <div className="book-grid">
               {filteredBooks.map((book) => (
@@ -92,8 +91,8 @@ export default function App() {
             </div>
           ) : (
             <div className="empty-state" role="status">
-              <h2>No matching books found</h2>
-              <p>Try a different search term, genre, or reading status.</p>
+              <h2>No books found</h2>
+              <p>Try changing your search term, genre, or reading status.</p>
             </div>
           )}
         </section>
